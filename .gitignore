@@ -1,6 +1,7 @@
 # VSCode Workspace
-.vscode
 *.code-workspace
 
 # Executables files
 *.run
+config.bat
+node_modules
